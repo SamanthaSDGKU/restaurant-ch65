@@ -12,6 +12,10 @@ a{
     text-decoration: none;
 }
 /*utilities*/
+.container{
+    width: 80%;
+    margin:50px auto;
+}
 .link-selected{
     color: rgb(108, 8, 8);
     text-decoration: underline;
@@ -80,4 +84,28 @@ a{
     color:white;
 }
 
+/*to go*/
+.form-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
+.form-container{
+    width: 30%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.form-control{
+    margin: 10px auto;
+}
+.form-control input,
+.form-control textarea,
+.form-control select{
+    width: 100%;
+    padding: 3px;
+}
+.form-control label{
+    font-size:12px;
+}
